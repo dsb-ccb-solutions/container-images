@@ -11,7 +11,7 @@ This repository contains custom Docker container images for development environm
 ## Image Targets
 
 ### Base (`base`)
-- Ubuntu 24.04 foundation
+- Ubuntu 26.04 foundation
 - Essential development tools (git, ripgrep, fzf, fd-find, jq, eza, tmux)
 - Multiple shells (bash, zsh, fish)
 - System-wide configuration and user setup
