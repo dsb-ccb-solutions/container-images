@@ -31,7 +31,7 @@ RUN <<EOT
   curl -fsSL https://mise.jdx.dev/gpg-key.pub | gpg --dearmor -o /etc/apt/keyrings/mise-archive-keyring.gpg
   echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/mise-archive-keyring.gpg] https://mise.jdx.dev/deb stable main" | tee /etc/apt/sources.list.d/mise.list > /dev/null
   apt-get update && apt-get install -y --no-install-recommends \
-    mise=2026.2.11
+    mise=2026.12.11
   echo "Mise installed."
 # install base tooling
   apt-get install -y --no-install-recommends \
