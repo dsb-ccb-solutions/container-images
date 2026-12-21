@@ -28,10 +28,10 @@ RUN <<EOT
   install -dm 755 /etc/apt/keyrings
 #  mise (https://mise.jdx.dev)
   # wget -qO - https://mise.jdx.dev/gpg-key.pub | gpg --dearmor | tee /etc/apt/keyrings/mise-archive-keyring.gpg 1> /dev/null
-  curl -fsSL https://mise.jdx.dev/gpg-key.pub | gpg --dearmor -o /etc/apt/keyrings/mise-archive-keyring.gpg
-  echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/mise-archive-keyring.gpg] https://mise.jdx.dev/deb stable main" | tee /etc/apt/sources.list.d/mise.list > /dev/null
-  apt-get update && apt-get install -y --no-install-recommends \
-    mise=v2026.12.15
+#  curl -fsSL https://mise.jdx.dev/gpg-key.pub | gpg --dearmor -o /etc/apt/keyrings/mise-archive-keyring.gpg
+#  echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/mise-archive-keyring.gpg] https://mise.jdx.dev/deb stable main" | tee /etc/apt/sources.list.d/mise.list > /dev/null
+#  apt-get update && apt-get install -y --no-install-recommends mise=2026.12.11
+  add-apt-repository -y ppa:jdxcode/mise && apt-get update && apt-get install -y --no-install-recommends mise
   echo "Mise installed."
 # install base tooling
   apt-get install -y --no-install-recommends \
