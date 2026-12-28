@@ -115,7 +115,7 @@ RUN --mount=type=secret,id=mise_github_token,uid=1000 <<EOT
   mise use --global --yes \
     node@lts \
     uv@latest \
-    neovim@latest \
+    aqua:neovim/neovim@latest \
     starship@latest \
     lazygit@latest \
     github-cli@latest \
